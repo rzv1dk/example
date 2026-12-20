@@ -18,3 +18,4 @@ This is a working example of the GitHub + Cloudflare Pages setup described in
 To turn this into the real thing: push this repo to GitHub, then follow
 `toxicology-site-setup-guide.md` from Step 6 onward (branch protection →
 Cloudflare Pages → custom domain).
+<!-- Cloudflare connection test -->
